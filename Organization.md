@@ -24,19 +24,18 @@ Because one of the goal of this project is to learn more about SCRUM, roles are 
 
 Rémy starts as SM and Wylwi starts as PO, meaning that the rotation will be as follows:
 
-| Week | Product Owner | SCRUM Master |
-|------|---------------|--------------|
-| 4 | Wylwi | Rémy |
-| 5 | Maël | David |
-| 6 | mchac15 | Wylwi |
-| 7 | Rémy | Maël |
-| 8 | David | mchac15 |
-| 9 | Wylwi | Rémy |
-| 10 | Maël | David |
-| 11 | mchac15 | Wylwi |
-| 12 | Rémy | Maël |
-| 13 | David | mchac15 |
-| 14 | Wylwi | Rémy |
+| Week | Sprint | Product Owner | SCRUM Master |
+|------|-|---------------|--------------|
+| 5 | 1 | Wylwi | Rémy |
+| 6 | 2 | Maël | David |
+| 7 | 3 | mchac15 | Wylwi |
+| 8 | 4 | Rémy | Maël |
+| 9 | 5 | David | mchac15 |
+| 10 | 6 | Wylwi | Rémy |
+| 11 | 7 | Maël | David |
+| 12 | 8 | mchac15 | Wylwi |
+| 13 | 9 | Rémy | Maël |
+| 14 | 10 | David | mchac15 |
 
 ## Time table organization
 

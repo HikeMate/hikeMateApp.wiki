@@ -28,18 +28,15 @@ The general workflow of creating a feature/fix for Hike Mate is
 
 ## Branch naming convention
 
-Branches are named depending on the person that creates it to work on something. The pattern is
-
-```
-[initials]/[description]
-```
-
-For example, if Maël wants to work on a sign-in screen, he might create a branch named `mi/feat-sign-in-screen`. `mi` are the initials of `Maël Imhof`, and `feat-sign-in-screen` is the description.
-
-The developer is free to choose the description, meeting those criteria:
-
-- The name is all lowercase (no uppercase letters in the branch name)
-- The only separator used is `-` (no spaces, underscores, ...)
+> [!NOTE]
+> This section has to be updated. Meanwhile, keep in mind that the branch naming is **not with initials anymore**. In the latest meeting, it was decided that branches shall be named with a similar convention as for [Git commits](https://www.conventionalcommits.org/en/v1.0.0/). Basically, the branch name is prefixed by a type of change (`fix`, `feat`, `test`, ...), followed by a `/` character and then a descriptive name of what the branch is about.
+>
+> For example, if someone wants to work on a sign-in screen, he might create a branch named `feat/sign-in-screen`. `feat` is the type (see accepted types in the [Git commits](https://www.conventionalcommits.org/en/v1.0.0/) convention), and `sign-in-screen` is a short, descriptive name of what code the branch will hold.
+>
+> The developer is free to choose the description, meeting those criteria:
+>
+> - The name is all lowercase (no uppercase letters in the branch name)
+> - The only separator used is `-` (no spaces, underscores, ...)
 
 ## How to write a PR
 
