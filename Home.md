@@ -1,3 +1,6 @@
+> [!NOTE]
+> For the Milestone 1 deliverables, see [this page](./Milestone-1).
+
 Welcome to the Hike Mate wiki.
 
 Hike Mate is a beginner-friendly hiking companion app for Android. For a more detailed presentation of Hike Mate itself, please refer to the [README](https://github.com/HikeMate/hikeMateApp) of the app's repository.
