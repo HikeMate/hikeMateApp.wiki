@@ -12,4 +12,4 @@ Here are the links for milestone 1 :
    - *[Maël's individual retrospective](https://docs.google.com/spreadsheets/d/1MCcTVKUK9GoZoS0Oq-UoDsjRjMqbAa4S9AYJ5wYbufo/edit?usp=sharing)*
    - *[Mathéo's individual retrospective](https://docs.google.com/spreadsheets/d/1-jbW8EAPlGvX0QIk6ruU_VzpqEP01rD44JQK-mLXtNI/edit?gid=1879341638#gid=1879341638)*
 
-The architecture [diagram] (https://excalidraw.com/#json=CmTW2w9uCvZiB0Ba-RMEo,4HCBowSuVRJMrDFuGSFXxQ) for now.
+[The architecture diagram](https://excalidraw.com/#json=CmTW2w9uCvZiB0Ba-RMEo,4HCBowSuVRJMrDFuGSFXxQ) for now.
