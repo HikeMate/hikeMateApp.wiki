@@ -9,9 +9,9 @@ Here are the links for milestone 1 :
    - *[Wylwi's individual retrospective](https://docs.google.com/spreadsheets/d/1X6vRAaXEHzkvG75eNM9WwhPf4zW4eTHjnjtWg7DZr8g/edit?usp=drive_link)*
    - *[Maël's individual retrospective](https://docs.google.com/spreadsheets/d/1MCcTVKUK9GoZoS0Oq-UoDsjRjMqbAa4S9AYJ5wYbufo/edit?usp=sharing)*
    - *[Mathéo's individual retrospective](https://docs.google.com/spreadsheets/d/1-jbW8EAPlGvX0QIk6ruU_VzpqEP01rD44JQK-mLXtNI/edit?gid=1879341638#gid=1879341638)*
-- The **architecture diagram** is available [here](https://excalidraw.com/#json=CmTW2w9uCvZiB0Ba-RMEo,4HCBowSuVRJMrDFuGSFXxQ) (also see the exported image version below)
+- The **architecture diagram** is available [here](https://excalidraw.com/#room=be74b2e019e5dbf5aa8f,rE0Lmz0jZHwV9EdYpKPiZw) (also see the exported image version below)
 - The **APK** can be found in the [first release on the GitHub repository](https://github.com/HikeMate/hikeMateApp/releases/tag/milestone-1) as an asset or directly in the [last run of the APK builder](https://github.com/HikeMate/hikeMateApp/actions/runs/11401160905).
 
 
 
-![](images/architecture-diagram-m1.png)
+<img width="1025" alt="image" src="https://github.com/user-attachments/assets/efeee78d-4874-44a3-9753-f9a275d0b932">
