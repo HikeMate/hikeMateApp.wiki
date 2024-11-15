@@ -1,4 +1,4 @@
-Here are the links for milestone 1 :
+Here are the links for milestone 2 :
 
 - [**Stand up Minutes**](https://docs.google.com/spreadsheets/d/1dXpya4yxy95dGchUTbPtJji7dPVKwJwMo2tNb2ETfeE/edit?gid=756765363#gid=756765363)
 - [**Team Retrospective**](https://docs.google.com/spreadsheets/d/1S7Irn2VvNTCNGVPFl4PV-ejefyxn_emKsWoDF5h37aY/edit?gid=2104623826#gid=2104623826)
