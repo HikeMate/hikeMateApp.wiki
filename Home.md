@@ -1,5 +1,5 @@
 > [!NOTE]
-> For the Milestone 1 deliverables, see [this page](./Milestone-1).
+> For the Milestone 2 deliverables, see [this page](./Milestone-2).
 
 Welcome to the Hike Mate wiki.
 
