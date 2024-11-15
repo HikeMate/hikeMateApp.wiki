@@ -10,7 +10,7 @@ Here are the links for milestone 2 :
    - *[Maël's individual retrospective](https://docs.google.com/spreadsheets/d/1MCcTVKUK9GoZoS0Oq-UoDsjRjMqbAa4S9AYJ5wYbufo/edit?usp=sharing)*
    - *[Mathéo's individual retrospective](https://docs.google.com/spreadsheets/d/1-jbW8EAPlGvX0QIk6ruU_VzpqEP01rD44JQK-mLXtNI/edit?gid=1879341638#gid=1879341638)*
 - The **architecture diagram** is available [here](https://excalidraw.com/#room=be74b2e019e5dbf5aa8f,rE0Lmz0jZHwV9EdYpKPiZw) (also see the exported image version below)
-- The **APK** can be found in the [first release on the GitHub repository](https://github.com/HikeMate/hikeMateApp/releases/tag/milestone-1) as an asset or directly in the [last run of the APK builder](https://github.com/HikeMate/hikeMateApp/actions/runs/11401160905).
+- The **APK** can be found in the [latest release on the GitHub repository](https://github.com/HikeMate/hikeMateApp/releases/tag/milestone-2) as an asset or directly in the [last run of the APK builder](https://github.com/HikeMate/hikeMateApp/actions/runs/11854672798).
 
 
 
