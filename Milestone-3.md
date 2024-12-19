@@ -10,7 +10,7 @@ Here are the links for milestone 3 :
    - *[Maël's individual retrospective](https://docs.google.com/spreadsheets/d/1MCcTVKUK9GoZoS0Oq-UoDsjRjMqbAa4S9AYJ5wYbufo/edit?usp=sharing)*
    - *[Mathéo's individual retrospective](https://docs.google.com/spreadsheets/d/1-jbW8EAPlGvX0QIk6ruU_VzpqEP01rD44JQK-mLXtNI/edit?gid=1879341638#gid=1879341638)*
 - The **architecture diagram** is available [as an Excalidraw link](https://excalidraw.com/#json=HWkgLdhejIEzjL0Vuz7Ar,pG7H5PR27iZM6gQDCkj14A) or [as an SVG](images/architecture-diagram-m3.svg) (also see the displayed image below).
-- The **APK** can be found in the [latest release on the GitHub repository](https://github.com/HikeMate/hikeMateApp/releases/tag/milestone-3) as an asset or directly in the [last run of the APK builder](https://github.com/HikeMate/hikeMateApp/actions/runs/11854672798).
+- The **APK** can be found in the [latest release on the GitHub repository](https://github.com/HikeMate/hikeMateApp/releases/tag/milestone-3) as an asset or directly in the [last run of the APK builder](https://github.com/HikeMate/hikeMateApp/actions/runs/12422578577).
 
 ## Architecture Diagram
 
